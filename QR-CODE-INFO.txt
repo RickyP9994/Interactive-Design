@@ -1,0 +1,5 @@
+No permanent access QR is included because the app has not been published to a public URL.
+"
+"Run `npx expo start --tunnel` to get an Expo Go QR for testing. For a permanent QR, publish the app and run:
+"
+"`npm run qr -- https://your-real-published-app-url`
